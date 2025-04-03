@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burger SA - Régie Immobilière Genève</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Feuille de style -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <div class="logo">
+        <h1>Burger SA</h1>
+      </div>
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#nos-biens">Nos biens</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="cta">
+        <a href="#contact" class="btn-estimation">Demander une estimation</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <section id="accueil" class="hero">
+    <div class="hero-overlay">
+      <div class="container hero-content">
+        <h2>Votre régie de confiance à Genève</h2>
+        <a href="#nos-biens" class="btn-primary">Découvrir nos biens</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Nos biens -->
+  <section id="nos-biens" class="properties">
+    <div class="container">
+      <h2>Nos biens</h2>
+      <div class="property-cards">
+        <!-- Exemple de carte 1 -->
+        <div class="card">
+          <img src="images/appartement.jpg" alt="Appartement de luxe">
+          <div class="card-content">
+            <h3>Appartement de luxe</h3>
+            <p>Prix: CHF 1'200'000</p>
+            <p>Localisation: Centre-ville, Genève</p>
+            <p>Type: Appartement</p>
+            <p>Surface: 120 m²</p>
+          </div>
+        </div>
+        <!-- Exemple de carte 2 -->
+        <div class="card">
+          <img src="images/maison.jpg" alt="Maison moderne">
+          <div class="card-content">
+            <h3>Maison moderne</h3>
+            <p>Prix: CHF 2'500'000</p>
+            <p>Localisation: Quartier des Eaux-Vives, Genève</p>
+            <p>Type: Maison</p>
+            <p>Surface: 250 m²</p>
+          </div>
+        </div>
+        <!-- Exemple de carte 3 -->
+        <div class="card">
+          <img src="images/local.jpg" alt="Local commercial">
+          <div class="card-content">
+            <h3>Local commercial</h3>
+            <p>Prix: CHF 3'000'000</p>
+            <p>Localisation: Genève Centre</p>
+            <p>Type: Local commercial</p>
+            <p>Surface: 150 m²</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Services -->
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Nos Services</h2>
+      <div class="services-list">
+        <div class="service-item">
+          <h3>Gestion locative</h3>
+          <p>Une gestion complète pour vos biens.</p>
+        </div>
+        <div class="service-item">
+          <h3>Vente</h3>
+          <p>Accompagnement personnalisé dans la vente.</p>
+        </div>
+        <div class="service-item">
+          <h3>Achat</h3>
+          <p>Trouvez la propriété idéale pour vous.</p>
+        </div>
+        <div class="service-item">
+          <h3>Estimation gratuite</h3>
+          <p>Obtenez une estimation précise et fiable.</p>
+        </div>
+        <div class="service-item">
+          <h3>Conseils personnalisés</h3>
+          <p>Des conseils sur mesure pour vos projets immobiliers.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section À propos -->
+  <section id="a-propos" class="about">
+    <div class="container">
+      <h2>À propos de Burger SA</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>Depuis plusieurs années, Burger SA est une régie immobilière de confiance à Genève. Nous mettons un point d’honneur à offrir proximité, transparence et professionnalisme à nos clients. Notre équipe dévouée travaille pour vous offrir les meilleures opportunités du marché immobilier.</p>
+        </div>
+        <div class="about-image">
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Témoignages (optionnelle) -->
+  <section id="temoignages" class="testimonials">
+    <div class="container">
+      <h2>Témoignages</h2>
+      <div class="testimonials-list">
+        <div class="testimonial-item">
+          <blockquote>
+            <p>"Burger SA a su transformer mon projet immobilier en réalité."</p>
+          </blockquote>
+          <p class="client-name">Jean</p>
+        </div>
+        <div class="testimonial-item">
+          <blockquote>
+            <p>"Professionnalisme et transparence, je recommande vivement Burger SA."</p>
+          </blockquote>
+          <p class="client-name">Sophie</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Contact -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contactez-nous</h2>
+      <div class="contact-content">
+        <form action="#" method="post" class="contact-form">
+          <input type="text" name="nom" placeholder="Votre nom" required>
+          <input type="email" name="email" placeholder="Votre email" required>
+          <input type="téléphone" name="téléphone"" placeholder="Votre numéro" required>
+          <textarea name="message" placeholder="Votre message" required></textarea>
+          <button type="submit">Envoyer</button>
+        </form>
+        <div class="contact-info">
+          <p><strong>Adresse:</strong> Rue de Lyon 93, 1203 Genève </p>
+          <p><strong>Téléphone:</strong> +41 22 716 50 50</p>
+          <p><strong>Email:</strong> info@burger-sa.ch </p>
+          <div class="map">
+            <!-- Carte interactive ou image -->
+            <img src="images/carte de genève.gif" alt="Carte interactive de Genève">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-social">
+        <a href="#">Facebook</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+      </div>
+      <div class="footer-legal">
+        <a href="#">Mentions légales</a>
+        <a href="#">Politique de confidentialité</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
